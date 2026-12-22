@@ -864,7 +864,9 @@
 
   async function init() {
     try {
-      const res = await fetch('data/products.json');
+      // 兼容两种部署结构：优先 data/products.json，失败则回退到根目录 products.json
+      let res = await fetch('data/products.json');
+      if (!res.ok) res = await fetch('products.json');
       const data = await res.json();
       products = data.products;
       renderCategories(data.categories);
