@@ -572,7 +572,7 @@
         </div>
       </div>
       <div class="hero-img">
-        <video id="heroVideo" src="videos/factory.mp4" type="video/mp4" autoplay loop muted playsinline preload="auto" poster="images/factory-building.jpg"></video>
+        <video id="heroVideo" src="videos/factory.mp4" type="video/mp4" loop muted playsinline preload="metadata" poster="images/factory-building.jpg"></video>
         <span class="video-live-badge"><span class="pulse"></span> Live Factory Tour</span>
         <button class="video-play-btn" id="heroPlayBtn" type="button" aria-label="Play video">
           <svg viewBox="0 0 24 24" width="32" height="32"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
@@ -1707,35 +1707,38 @@
       }
     });
 
-    // 视频自动播放兜底（手机浏览器 autoplay 可能被拦截，主动调用 play）
+    // HOME 主视频：改为手动点击播放，不再自动播放
+    const heroVideo = document.getElementById('heroVideo');
+    const heroBtn = document.getElementById('heroPlayBtn');
+    if (heroVideo && heroBtn) {
+      heroVideo.muted = true;
+      heroVideo.defaultMuted = true;
+      heroVideo.setAttribute('muted', '');
+      heroVideo.setAttribute('playsinline', '');
+      heroVideo.setAttribute('webkit-playsinline', '');
+      const syncHeroBtn = () => {
+        if (heroVideo.paused || heroVideo.ended) heroBtn.classList.remove('hidden');
+        else heroBtn.classList.add('hidden');
+      };
+      heroBtn.addEventListener('click', () => {
+        heroVideo.play().then(syncHeroBtn).catch(() => {});
+      });
+      heroVideo.addEventListener('play', syncHeroBtn);
+      heroVideo.addEventListener('pause', syncHeroBtn);
+      heroVideo.addEventListener('ended', syncHeroBtn);
+      syncHeroBtn();
+    }
+
+    // 其它视频自动播放兜底（手机浏览器 autoplay 可能被拦截，主动调用 play）
     document.querySelectorAll('video[autoplay]').forEach(v => {
       v.muted = true;
       v.defaultMuted = true;
       v.setAttribute('muted', '');
       v.setAttribute('playsinline', '');
       v.setAttribute('webkit-playsinline', '');
-
-      // 播放按钮交互（引导用户点击播放）
-      const btn = document.getElementById('heroPlayBtn');
-      const syncBtn = () => {
-        if (!btn) return;
-        if (v.paused || v.ended) { btn.classList.remove('hidden'); }
-        else { btn.classList.add('hidden'); }
-      };
-      if (btn) {
-        btn.addEventListener('click', () => {
-          v.play().then(() => { btn.classList.add('hidden'); }).catch(() => {});
-        });
-        v.addEventListener('play', syncBtn);
-        v.addEventListener('pause', syncBtn);
-      }
-
       const tryPlay = () => {
         const p = v.play();
-        if (p && p.then) {
-          p.then(() => { if (btn) btn.classList.add('hidden'); })
-           .catch(() => { if (btn) btn.classList.remove('hidden'); });
-        }
+        if (p && p.then) p.catch(() => {});
       };
       v.addEventListener('loadedmetadata', tryPlay);
       v.addEventListener('canplay', tryPlay);
