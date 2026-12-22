@@ -648,7 +648,7 @@
     <div class="about-media">
       <div class="about-media-card factory">
         <div class="media-wrap">
-          <video src="videos/production.mp4" autoplay loop muted playsinline controls poster="images/workshop-process.jpg"></video>
+          <video src="videos/production.mp4" loop muted playsinline controls preload="metadata" poster="images/workshop-process.jpg"></video>
           <span class="media-live-badge"><span class="pulse"></span> Live Factory Tour</span>
         </div>
         <div class="media-caption"><span class="dot"></span><div>Inside Our Factory<small>Our production workshop in action</small></div></div>
@@ -659,7 +659,7 @@
       <p style="color: var(--muted); margin-bottom: 8px;">Visit us at Yiwu International Trade City.</p>
       <div class="about-media-card showroom">
         <div class="media-wrap">
-          <video src="videos/showroom.mp4" autoplay loop muted playsinline controls poster="images/warehouse.jpg"></video>
+          <video src="videos/showroom.mp4" loop muted playsinline controls preload="metadata" poster="images/warehouse.jpg"></video>
           <span class="media-live-badge showroom-live-badge"><span class="pulse"></span> Visit Our Showroom</span>
         </div>
         <div class="media-caption"><span class="dot"></span><div>Yiwu Showroom<small>Visit us at Yiwu International Trade City</small></div></div>
@@ -814,7 +814,7 @@
     </div>
     <div class="m-video" id="mVideo" style="display:none;">
       <div class="m-video-label">🎬 Product Video</div>
-      <video id="mVideoPlayer" autoplay loop muted playsinline controls></video>
+      <video id="mVideoPlayer" loop muted playsinline controls></video>
     </div>
     <div class="g-strip" id="gStrip"></div>
     <div class="m-detail" id="mDetail" style="display:none;">
@@ -1728,27 +1728,6 @@
       heroVideo.addEventListener('ended', syncHeroBtn);
       syncHeroBtn();
     }
-
-    // 其它视频自动播放兜底（手机浏览器 autoplay 可能被拦截，主动调用 play）
-    document.querySelectorAll('video[autoplay]').forEach(v => {
-      v.muted = true;
-      v.defaultMuted = true;
-      v.setAttribute('muted', '');
-      v.setAttribute('playsinline', '');
-      v.setAttribute('webkit-playsinline', '');
-      const tryPlay = () => {
-        const p = v.play();
-        if (p && p.then) p.catch(() => {});
-      };
-      v.addEventListener('loadedmetadata', tryPlay);
-      v.addEventListener('canplay', tryPlay);
-      v.addEventListener('loadeddata', tryPlay);
-      // 首次触摸/滚动/点击时再尝试一次（部分安卓 WebView 需用户手势后）
-      ['touchstart', 'touchend', 'scroll', 'click'].forEach(evt => {
-        document.addEventListener(evt, tryPlay, { once: true, passive: true });
-      });
-      tryPlay();
-    });
   }
 
   init();
