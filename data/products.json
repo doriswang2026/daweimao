@@ -523,7 +523,7 @@
       "model": "DW-586",
       "category": "kindergarten",
       "series": "Kindergarten",
-      "size": "30×25×12",
+      "size": "23×14×30",
       "priceCny": 25,
       "priceUsd": 3.5,
       "ctn": 100,
@@ -537,7 +537,22 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-586.jpg"
+        "images/products/_main/DW-586.jpg",
+        "images/products/_main/DW-586-royal-blue.jpg",
+        "images/products/_main/DW-586-royal-blue-red.jpg",
+        "images/products/_main/DW-586-sky-blue.jpg",
+        "images/products/_main/DW-586-purple.jpg",
+        "images/products/_main/DW-586-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-586-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        2180,
+        3960,
+        6040,
+        8040,
+        9310,
+        11680
       ]
     },
     {
