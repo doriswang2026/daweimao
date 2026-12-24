@@ -1426,7 +1426,9 @@
         "images/products/_main/DW-589-purple.jpg",
         "images/products/_main/DW-589-pink.jpg"
       ],
-      "video": "videos/589.mp4"
+      "video": "videos/589.mp4",
+      "detail": "images/products/_main/DW-589-detail-long.jpg",
+      "detailAnchors": [0, 3000, 6400, 9400, 12000]
     },
     {
       "model": "DW-591",
