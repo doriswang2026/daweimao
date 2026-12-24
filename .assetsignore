@@ -3,3 +3,4 @@ wrangler.jsonc
 部署清单.md
 .git
 *.md
+*.miora
