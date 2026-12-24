@@ -460,15 +460,28 @@
       "series": "Kindergarten",
       "size": "30×25×12",
       "colors": [
-        "Blue",
+        "Purple",
+        "Royal Blue",
         "Green",
-        "Light Blue",
-        "Pink",
-        "Rose"
+        "Sky Blue",
+        "Pink"
       ],
       "stock": "In stock",
       "images": [
-        "images/products/_main/DW-239.jpg"
+        "images/products/_main/DW-239.jpg",
+        "images/products/_main/DW-239-purple.jpg",
+        "images/products/_main/DW-239-royal-blue.jpg",
+        "images/products/_main/DW-239-green.jpg",
+        "images/products/_main/DW-239-sky-blue.jpg",
+        "images/products/_main/DW-239-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-239-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
       ]
     },
     {
