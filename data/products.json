@@ -251,7 +251,9 @@
         "images/products/_main/1826-1-04.jpg",
         "images/products/_main/1826-1-05.jpg"
       ],
-      "video": "videos/1826-1.mp4"
+      "video": "videos/1826-1.mp4",
+      "detail": "images/products/_main/1826-1-detail-long.jpg",
+      "detailAnchors": [220, 2268, 4316, 6364, 8412, 10460, 12508]
     },
     {
       "model": "1827-1",
