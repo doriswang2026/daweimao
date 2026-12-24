@@ -61,6 +61,903 @@
   ],
   "products": [
     {
+      "model": "DW-238",
+      "category": "kids",
+      "series": "Kids Backpacks",
+      "size": "30×25×12",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Blue"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-238.jpg"
+      ]
+    },
+    {
+      "model": "DW-239",
+      "category": "kids",
+      "series": "Kids Backpacks",
+      "size": "30×25×12",
+      "colors": [
+        "Blue",
+        "Green",
+        "Light Blue",
+        "Pink",
+        "Rose"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-239.jpg"
+      ]
+    },
+    {
+      "model": "DW-572",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-572.jpg"
+      ]
+    },
+    {
+      "model": "DW-583",
+      "category": "primary",
+      "series": "Primary School Bags",
+      "size": "30×28×12",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Blue",
+        "Green"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-583.jpg"
+      ]
+    },
+    {
+      "model": "DW-585",
+      "category": "primary",
+      "series": "Primary School Bags",
+      "size": "30×28×12",
+      "colors": [
+        "Purple",
+        "Blue",
+        "Green",
+        "Pink"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-585.jpg"
+      ]
+    },
+    {
+      "model": "586-318",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "27×23.5×12",
+      "priceCny": 22,
+      "priceUsd": 3.0,
+      "ctn": 120,
+      "cbm": 0.2,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "586-319",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "27×23.5×12",
+      "priceCny": 22,
+      "priceUsd": 3.0,
+      "ctn": 120,
+      "cbm": 0.2,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "DW-586",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Royal Blue Red",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-586.jpg"
+      ]
+    },
+    {
+      "model": "DW-587",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-587.jpg",
+        "images/products/_main/DW-587-green.jpg",
+        "images/products/_main/DW-587-royal-blue.jpg",
+        "images/products/_main/DW-587-sky-blue.jpg",
+        "images/products/_main/DW-587-purple.jpg",
+        "images/products/_main/DW-587-pink.jpg"
+      ],
+      "video": "videos/587.mp4",
+      "detail": "images/products/_main/DW-587-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
+      ]
+    },
+    {
+      "model": "DW-588",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-588.jpg"
+      ]
+    },
+    {
+      "model": "DW-589",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-589.jpg",
+        "images/products/_main/DW-589-green.jpg",
+        "images/products/_main/DW-589-royal-blue.jpg",
+        "images/products/_main/DW-589-sky-blue.jpg",
+        "images/products/_main/DW-589-purple.jpg",
+        "images/products/_main/DW-589-pink.jpg"
+      ],
+      "video": "videos/589.mp4",
+      "detail": "images/products/_main/DW-589-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
+      ]
+    },
+    {
+      "model": "DW-590",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-590.jpg"
+      ]
+    },
+    {
+      "model": "DW-591",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-591.jpg"
+      ]
+    },
+    {
+      "model": "DW-592",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-592.jpg"
+      ]
+    },
+    {
+      "model": "DW-593",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-593.jpg"
+      ]
+    },
+    {
+      "model": "DW-594",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-594.jpg"
+      ]
+    },
+    {
+      "model": "DW-595",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-595.jpg"
+      ]
+    },
+    {
+      "model": "DW-596",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-596.jpg"
+      ]
+    },
+    {
+      "model": "DW-597",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-597.jpg"
+      ]
+    },
+    {
+      "model": "DW-678",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "31×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Royal Blue Red",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-678.jpg"
+      ]
+    },
+    {
+      "model": "1015",
+      "category": "primary",
+      "series": "School",
+      "size": "42×30×19",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Powder",
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Sky Blue"
+      ],
+      "images": [
+        "images/products/_main/1015.jpg"
+      ]
+    },
+    {
+      "model": "1016",
+      "category": "primary",
+      "series": "School",
+      "size": "42×30×19",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Powder",
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Sky Blue"
+      ],
+      "images": [
+        "images/products/_main/1016.jpg"
+      ]
+    },
+    {
+      "model": "1019",
+      "category": "primary",
+      "series": "School",
+      "size": "42×30×19",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Powder",
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Sky Blue"
+      ],
+      "images": [
+        "images/products/_main/1019.jpg"
+      ]
+    },
+    {
+      "model": "DW-1021",
+      "category": "primary",
+      "series": "School",
+      "size": "42×30×19",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue Green",
+        "Royal Blue",
+        "Black",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "DW-1023",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Red",
+        "Black"
+      ],
+      "images": [
+        "images/products/_main/1023.jpg"
+      ]
+    },
+    {
+      "model": "DW-1025",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Red",
+        "Black"
+      ],
+      "images": [
+        "images/products/_main/1025.jpg"
+      ]
+    },
+    {
+      "model": "DW-1026",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Red",
+        "Black"
+      ],
+      "images": [
+        "images/products/_main/1026.jpg"
+      ]
+    },
+    {
+      "model": "DW-1027",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Red",
+        "Black"
+      ],
+      "images": [
+        "images/products/_main/1027.jpg"
+      ]
+    },
+    {
+      "model": "DW-1211",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue",
+        "Black",
+        "Green"
+      ],
+      "images": [
+        "images/products/_main/1211.jpg"
+      ]
+    },
+    {
+      "model": "DW-1212",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Red",
+        "Black",
+        "Red"
+      ],
+      "images": [
+        "images/products/_main/1212.jpg"
+      ]
+    },
+    {
+      "model": "DW-1213",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue",
+        "Black",
+        "Red"
+      ],
+      "images": [
+        "images/products/_main/1213.jpg"
+      ]
+    },
+    {
+      "model": "1215",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Black",
+        "Royal Blue Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/1215.jpg"
+      ]
+    },
+    {
+      "model": "DW-1216",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Red",
+        "Royal Blue Red"
+      ],
+      "images": [
+        "images/products/_main/1216.jpg"
+      ]
+    },
+    {
+      "model": "DW-1218",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Red",
+        "Royal Blue Red"
+      ],
+      "images": [
+        "images/products/_main/1218.jpg"
+      ]
+    },
+    {
+      "model": "DW-1611",
+      "category": "middle",
+      "series": "Middle Series",
+      "size": "49×31×18",
+      "colors": [
+        "Royal Blue",
+        "Black",
+        "Gray",
+        "Blue"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-1611.jpg"
+      ]
+    },
+    {
+      "model": "1803-1",
+      "category": "toddler",
+      "series": "18 Series",
+      "note": "Bow",
+      "size": "18×14×6",
+      "priceCny": 8.8,
+      "priceUsd": 1.2,
+      "ctn": 240,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Red",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/1803-1.jpg",
+        "images/products/_main/1803-1-white.jpg",
+        "images/products/_main/1803-1-pink.jpg",
+        "images/products/_main/1803-1-red.jpg",
+        "images/products/_main/1803-1-blue.jpg",
+        "images/products/_main/1803-1-rose-red.jpg",
+        "images/products/_main/1803-1-purple.jpg"
+      ],
+      "detail": "images/products/_main/1803-1-detail.jpg",
+      "detailAnchors": [
+        220,
+        2268,
+        4316,
+        6364,
+        8412,
+        10460,
+        12508,
+        14556
+      ],
+      "video": "videos/1803-1.mp4"
+    },
+    {
+      "model": "1805-1",
+      "category": "toddler",
+      "series": "18 Series",
+      "size": "18×14×6",
+      "priceCny": 8.8,
+      "priceUsd": 1.2,
+      "ctn": 240,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Red",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/1805-1.jpg",
+        "images/products/_main/1805-1-white.jpg",
+        "images/products/_main/1805-1-pink.jpg",
+        "images/products/_main/1805-1-red.jpg",
+        "images/products/_main/1805-1-blue.jpg",
+        "images/products/_main/1805-1-rose-red.jpg",
+        "images/products/_main/1805-1-purple.jpg"
+      ],
+      "video": "videos/1805.mp4",
+      "detail": "images/products/_main/1805-1-detail-long.jpg",
+      "detailAnchors": [
+        220,
+        2268,
+        4316,
+        6364,
+        8412,
+        10460,
+        12508,
+        14556
+      ]
+    },
+    {
+      "model": "DW-1809",
+      "category": "middle",
+      "series": "Middle Series",
+      "size": "46×31×18",
+      "colors": [
+        "Black",
+        "Blue",
+        "Purple",
+        "Green",
+        "Pink"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-1809.jpg"
+      ]
+    },
+    {
+      "model": "DW-1810",
+      "category": "middle",
+      "series": "Middle Series",
+      "size": "46.5×31×18",
+      "colors": [
+        "Black",
+        "Blue",
+        "Purple",
+        "Green",
+        "Pink"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-1810.jpg"
+      ]
+    },
+    {
+      "model": "DW-1811",
+      "category": "middle",
+      "series": "Middle Series",
+      "size": "46×31×18",
+      "colors": [
+        "Black",
+        "Blue",
+        "Purple",
+        "Green",
+        "Pink"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-1811.jpg"
+      ]
+    },
+    {
+      "model": "DW-1812",
+      "category": "middle",
+      "series": "Middle Series",
+      "size": "46×31×18",
+      "colors": [
+        "Black",
+        "Blue",
+        "Purple",
+        "Green",
+        "Pink"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-1812.jpg"
+      ]
+    },
+    {
+      "model": "DW-1815",
+      "category": "middle",
+      "series": "Middle Series",
+      "size": "46×31×18",
+      "colors": [
+        "Black",
+        "Blue",
+        "Purple",
+        "Green",
+        "Pink"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-1815.jpg"
+      ]
+    },
+    {
       "model": "1821-1",
       "category": "toddler",
       "series": "18 Series",
@@ -253,7 +1150,15 @@
       ],
       "video": "videos/1826-1.mp4",
       "detail": "images/products/_main/1826-1-detail-long.jpg",
-      "detailAnchors": [220, 2268, 4316, 6364, 8412, 10460, 12508]
+      "detailAnchors": [
+        220,
+        2268,
+        4316,
+        6364,
+        8412,
+        10460,
+        12508
+      ]
     },
     {
       "model": "1827-1",
@@ -284,7 +1189,15 @@
       ],
       "video": "videos/1827-1.mp4",
       "detail": "images/products/_main/1827-1-detail-long.jpg",
-      "detailAnchors": [220, 2268, 4316, 6364, 8412, 10460, 12508]
+      "detailAnchors": [
+        220,
+        2268,
+        4316,
+        6364,
+        8412,
+        10460,
+        12508
+      ]
     },
     {
       "model": "1828-1",
@@ -315,37 +1228,6 @@
       ],
       "video": "videos/1828-1.mp4",
       "detail": "images/products/_main/1828-1-detail-long.jpg",
-      "detailAnchors": [220, 2268, 4316, 6364, 8412, 10460, 12508]
-    },
-    {
-      "model": "1805-1",
-      "category": "toddler",
-      "series": "18 Series",
-      "size": "18×14×6",
-      "priceCny": 8.8,
-      "priceUsd": 1.2,
-      "ctn": 240,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Red",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/1805-1.jpg",
-        "images/products/_main/1805-1-white.jpg",
-        "images/products/_main/1805-1-pink.jpg",
-        "images/products/_main/1805-1-red.jpg",
-        "images/products/_main/1805-1-blue.jpg",
-        "images/products/_main/1805-1-rose-red.jpg",
-        "images/products/_main/1805-1-purple.jpg"
-      ],
-      "video": "videos/1805.mp4",
-      "detail": "images/products/_main/1805-1-detail-long.jpg",
       "detailAnchors": [
         220,
         2268,
@@ -353,2050 +1235,8 @@
         6364,
         8412,
         10460,
-        12508,
-        14556
+        12508
       ]
-    },
-    {
-      "model": "1803-1",
-      "category": "toddler",
-      "series": "18 Series",
-      "note": "Bow",
-      "size": "18×14×6",
-      "priceCny": 8.8,
-      "priceUsd": 1.2,
-      "ctn": 240,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Red",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/1803-1.jpg",
-        "images/products/_main/1803-1-white.jpg",
-        "images/products/_main/1803-1-pink.jpg",
-        "images/products/_main/1803-1-red.jpg",
-        "images/products/_main/1803-1-blue.jpg",
-        "images/products/_main/1803-1-rose-red.jpg",
-        "images/products/_main/1803-1-purple.jpg"
-      ],
-      "detail": "images/products/_main/1803-1-detail.jpg",
-      "detailAnchors": [
-        220,
-        2268,
-        4316,
-        6364,
-        8412,
-        10460,
-        12508,
-        14556
-      ],
-      "video": "videos/1803-1.mp4"
-    },
-    {
-      "model": "98072",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98072.jpg",
-        "images/products/_main/98072-rose-red.jpg",
-        "images/products/_main/98072-pink.jpg",
-        "images/products/_main/98072-white.jpg",
-        "images/products/_main/98072-blue.jpg",
-        "images/products/_main/98072-rainbow.jpg",
-        "images/products/_main/98072-purple.jpg"
-      ],
-      "detail": "images/products/_main/98072-detail-long.jpg",
-      "detailAnchors": [
-        220,
-        2268,
-        4316,
-        6364,
-        8412,
-        10460,
-        12508,
-        14556,
-        16604,
-        18652,
-        20700,
-        22748,
-        24796,
-        26844,
-        28892,
-        30940,
-        32988,
-        35036,
-        37084,
-        39132,
-        41180
-      ]
-    },
-    {
-      "model": "98085",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Pink",
-        "White",
-        "Purple",
-        "Rainbow"
-      ],
-      "images": [
-        "images/products/_main/98085.jpg",
-        "images/products/_main/98085-pink.jpg",
-        "images/products/_main/98085-white.jpg",
-        "images/products/_main/98085-white-2.jpg",
-        "images/products/_main/98085-purple.jpg",
-        "images/products/_main/98085-rainbow.jpg",
-        "images/products/_main/98085-white-3.jpg",
-        "images/products/_main/98085-pink-2.jpg"
-      ],
-      "detail": "images/products/_main/98085-detail-long.jpg",
-      "detailAnchors": [
-        220,
-        2268,
-        4316,
-        6364,
-        8412,
-        10460,
-        12508,
-        14556,
-        16604,
-        18652,
-        20700,
-        22748,
-        24796,
-        26844,
-        28892,
-        30940,
-        32988,
-        35036,
-        37084,
-        39132,
-        41180
-      ]
-    },
-    {
-      "model": "98083",
-      "category": "kids",
-      "series": "98 Series",
-      "note": "Shell",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98071",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98071.jpg"
-      ]
-    },
-    {
-      "model": "98068",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98068.jpg"
-      ]
-    },
-    {
-      "model": "98073",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98073.jpg"
-      ]
-    },
-    {
-      "model": "98086",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98087",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98087.jpg"
-      ]
-    },
-    {
-      "model": "98092",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98092.jpg"
-      ]
-    },
-    {
-      "model": "5967",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/5967.jpg"
-      ]
-    },
-    {
-      "model": "98022",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "24×10×21",
-      "priceCny": 18,
-      "priceUsd": 2.5,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98011",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×20×10",
-      "priceCny": 19,
-      "priceUsd": 2.7,
-      "ctn": 120,
-      "cbm": 0.2,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98011.jpg"
-      ]
-    },
-    {
-      "model": "586-318",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "27×23.5×12",
-      "priceCny": 22,
-      "priceUsd": 3.0,
-      "ctn": 120,
-      "cbm": 0.2,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98012",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "21×20×10",
-      "priceCny": 19,
-      "priceUsd": 2.7,
-      "ctn": 120,
-      "cbm": 0.2,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98012.jpg"
-      ]
-    },
-    {
-      "model": "586-319",
-      "category": "kids",
-      "series": "98 Series",
-      "size": "27×23.5×12",
-      "priceCny": 22,
-      "priceUsd": 3.0,
-      "ctn": 120,
-      "cbm": 0.2,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98099",
-      "category": "kids",
-      "series": "New Series",
-      "size": "21×10×20",
-      "priceCny": 18,
-      "priceUsd": 2.5,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98099.jpg"
-      ]
-    },
-    {
-      "model": "98070",
-      "category": "kids",
-      "series": "New Series",
-      "size": "21×10×20",
-      "priceCny": 18,
-      "priceUsd": 2.5,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98070.jpg"
-      ]
-    },
-    {
-      "model": "98026",
-      "category": "kids",
-      "series": "New Series",
-      "size": "21×10×20",
-      "priceCny": 18,
-      "priceUsd": 2.5,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98026.jpg"
-      ]
-    },
-    {
-      "model": "98097",
-      "category": "kids",
-      "series": "New Series",
-      "note": "PET sequin",
-      "size": "21×10×20",
-      "priceCny": 18,
-      "priceUsd": 2.5,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98097.jpg"
-      ]
-    },
-    {
-      "model": "98023",
-      "category": "kids",
-      "series": "New Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98023.jpg"
-      ]
-    },
-    {
-      "model": "98030",
-      "category": "kids",
-      "series": "New Series",
-      "size": "21×10×20",
-      "priceCny": 18,
-      "priceUsd": 2.5,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98030.jpg"
-      ]
-    },
-    {
-      "model": "98069",
-      "category": "kids",
-      "series": "New Series",
-      "size": "21×10×20",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98029",
-      "category": "kids",
-      "series": "New Series",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/98029.jpg"
-      ]
-    },
-    {
-      "model": "5978",
-      "category": "kids",
-      "series": "New Series",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "5985",
-      "category": "kids",
-      "series": "New Series",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/5985.jpg"
-      ]
-    },
-    {
-      "model": "5983",
-      "category": "kids",
-      "series": "New Series",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/5983.jpg"
-      ]
-    },
-    {
-      "model": "5970",
-      "category": "kids",
-      "series": "New Series",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "5928",
-      "category": "kids",
-      "series": "New Series",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/5928.jpg"
-      ]
-    },
-    {
-      "model": "5980",
-      "category": "kids",
-      "series": "New Series",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "5912",
-      "category": "kids",
-      "series": "New Series",
-      "size": "21×20×10",
-      "priceCny": 19,
-      "priceUsd": 2.7,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "In stock",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "5969",
-      "category": "kids",
-      "series": "Custom",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98025",
-      "category": "kids",
-      "series": "Custom",
-      "size": "21×10×20",
-      "priceCny": 18,
-      "priceUsd": 2.5,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98090",
-      "category": "kids",
-      "series": "Custom",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98093",
-      "category": "kids",
-      "series": "Custom",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98080",
-      "category": "kids",
-      "series": "Custom",
-      "size": "21×10×20",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "5927",
-      "category": "kids",
-      "series": "Custom",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.5,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "5926",
-      "category": "kids",
-      "series": "Custom",
-      "size": "24×10×21",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "5916",
-      "category": "kids",
-      "series": "Custom",
-      "size": "21×20×10",
-      "priceCny": 17.5,
-      "priceUsd": 2.45,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "5916-b",
-      "category": "kids",
-      "series": "Custom",
-      "note": "variant",
-      "size": "21×20×10",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "98013",
-      "category": "kids",
-      "series": "Custom",
-      "size": "21×20×10",
-      "priceCny": 17,
-      "priceUsd": 2.4,
-      "ctn": 120,
-      "cbm": 0.16,
-      "stock": "Custom",
-      "colors": [
-        "Rose Red",
-        "Pink",
-        "White",
-        "Blue",
-        "Rainbow",
-        "Purple"
-      ],
-      "images": []
-    },
-    {
-      "model": "DW-3611",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "26×20×10",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-3611.jpg",
-        "images/products/_main/DW-3611-royal-blue.jpg",
-        "images/products/_main/DW-3611-sky-blue.jpg",
-        "images/products/_main/DW-3611-purple.jpg",
-        "images/products/_main/DW-3611-pink.jpg"
-      ],
-      "detail": "images/products/_main/DW-3611-detail-long.jpg",
-      "detailAnchors": [0, 3787, 6308, 10691, 14432, 18274, 20150, 23686, 24947, 28765, 30725, 34382, 37429, 39824, 41151, 44851, 48251]
-    },
-    {
-      "model": "DW-3612",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "26×20×10",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-3612.jpg",
-        "images/products/_main/DW-3612-royal-blue.jpg",
-        "images/products/_main/DW-3612-sky-blue.jpg",
-        "images/products/_main/DW-3612-purple.jpg",
-        "images/products/_main/DW-3612-pink.jpg"
-      ],
-      "detail": "images/products/_main/DW-3612-detail-long.jpg",
-      "detailAnchors": [0, 3883, 6089, 9945, 13287, 16794, 18454, 21619, 22817, 26619, 28555, 32058, 35406, 38912, 41774],
-      "video": "videos/3612.mp4"
-    },
-    {
-      "model": "DW-3613",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "26×20×10",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-3613.jpg",
-        "images/products/_main/DW-3613-royal-blue.jpg",
-        "images/products/_main/DW-3613-sky-blue.jpg",
-        "images/products/_main/DW-3613-purple.jpg",
-        "images/products/_main/DW-3613-pink.jpg"
-      ],
-      "video": "videos/3613.mp4",
-      "detail": "images/products/_main/DW-3613-detail-long.jpg",
-      "detailAnchors": [0, 3313, 5353, 8731, 12386, 15997, 17755, 20975, 22152, 25014, 27254, 30733, 33587, 37271, 40680, 43791]
-    },
-    {
-      "model": "DW-587",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-587.jpg",
-        "images/products/_main/DW-587-green.jpg",
-        "images/products/_main/DW-587-royal-blue.jpg",
-        "images/products/_main/DW-587-sky-blue.jpg",
-        "images/products/_main/DW-587-purple.jpg",
-        "images/products/_main/DW-587-pink.jpg"
-      ],
-      "video": "videos/587.mp4",
-      "detail": "images/products/_main/DW-587-detail-long.jpg",
-      "detailAnchors": [0, 3000, 6400, 9400, 12000]
-    },
-    {
-      "model": "DW-589",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-589.jpg",
-        "images/products/_main/DW-589-green.jpg",
-        "images/products/_main/DW-589-royal-blue.jpg",
-        "images/products/_main/DW-589-sky-blue.jpg",
-        "images/products/_main/DW-589-purple.jpg",
-        "images/products/_main/DW-589-pink.jpg"
-      ],
-      "video": "videos/589.mp4",
-      "detail": "images/products/_main/DW-589-detail-long.jpg",
-      "detailAnchors": [0, 3000, 6400, 9400, 12000]
-    },
-    {
-      "model": "DW-591",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-591.jpg"
-      ]
-    },
-    {
-      "model": "DW-592",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-592.jpg"
-      ]
-    },
-    {
-      "model": "DW-595",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-595.jpg"
-      ]
-    },
-    {
-      "model": "DW-596",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-596.jpg"
-      ]
-    },
-    {
-      "model": "DW-586",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Royal Blue Red",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-586.jpg"
-      ]
-    },
-    {
-      "model": "DW-572",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-572.jpg"
-      ]
-    },
-    {
-      "model": "DW-2409",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-2409.jpg"
-      ]
-    },
-    {
-      "model": "DW-2404",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Purple",
-        "Pink",
-        "Red"
-      ],
-      "images": [
-        "images/products/_main/DW-2404.jpg"
-      ]
-    },
-    {
-      "model": "DW-588",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-588.jpg"
-      ]
-    },
-    {
-      "model": "DW-590",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-590.jpg"
-      ]
-    },
-    {
-      "model": "DW-593",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-593.jpg"
-      ]
-    },
-    {
-      "model": "DW-594",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-594.jpg"
-      ]
-    },
-    {
-      "model": "DW-597",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 25,
-      "priceUsd": 3.5,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-597.jpg"
-      ]
-    },
-    {
-      "model": "DW-678",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "31×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Royal Blue Red",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-678.jpg"
-      ]
-    },
-    {
-      "model": "DW-2108",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Pink",
-        "Royal Blue",
-        "Black",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/DW-2108.jpg"
-      ]
-    },
-    {
-      "model": "DW-2405",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Royal Blue Red",
-        "Pink",
-        "Purple",
-        "Beige Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-2405.jpg"
-      ]
-    },
-    {
-      "model": "DW-2408",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Pink",
-        "Royal Blue",
-        "Black",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/DW-2408.jpg"
-      ]
-    },
-    {
-      "model": "DW-2109",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Pink",
-        "Royal Blue",
-        "Black",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/DW-2109.jpg"
-      ]
-    },
-    {
-      "model": "DW-2107",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Blue Red",
-        "Royal Blue Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-2107.jpg"
-      ]
-    },
-    {
-      "model": "DW-2406",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Blue Red",
-        "Green",
-        "Beige Pink",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-2406.jpg"
-      ]
-    },
-    {
-      "model": "DW-2407",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "30×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Orange",
-        "Royal Blue",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-2407.jpg"
-      ]
-    },
-    {
-      "model": "DW-6917",
-      "category": "primary",
-      "series": "School",
-      "size": "39×29×19",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue Green",
-        "Royal Blue",
-        "Black",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "DW-6719",
-      "category": "primary",
-      "series": "School",
-      "size": "39×29×17",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Black",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/6719.jpg"
-      ]
-    },
-    {
-      "model": "DW-6818",
-      "category": "primary",
-      "series": "School",
-      "size": "42×30×18",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 45,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Black-Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "1015",
-      "category": "primary",
-      "series": "School",
-      "size": "42×30×19",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Powder",
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Sky Blue"
-      ],
-      "images": [
-        "images/products/_main/1015.jpg"
-      ]
-    },
-    {
-      "model": "1016",
-      "category": "primary",
-      "series": "School",
-      "size": "42×30×19",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Powder",
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Sky Blue"
-      ],
-      "images": [
-        "images/products/_main/1016.jpg"
-      ]
-    },
-    {
-      "model": "1019",
-      "category": "primary",
-      "series": "School",
-      "size": "42×30×19",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Powder",
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Sky Blue"
-      ],
-      "images": [
-        "images/products/_main/1019.jpg"
-      ]
-    },
-    {
-      "model": "3342",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×18",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue Green",
-        "Purple",
-        "Pink",
-        "Sky Blue"
-      ],
-      "images": [
-        "images/products/_main/3342.jpg"
-      ]
-    },
-    {
-      "model": "DW-3511",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Black-Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/3511.jpg"
-      ]
-    },
-    {
-      "model": "DW-3512",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Black-Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/3512.jpg"
-      ]
-    },
-    {
-      "model": "DW-3513",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Black",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/3513.jpg"
-      ]
-    },
-    {
-      "model": "9927",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "9928",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Black",
-        "Royal Blue Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "9929",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Black",
-        "Royal Blue Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "1215",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Black",
-        "Royal Blue Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/1215.jpg"
-      ]
-    },
-    {
-      "model": "DW-1023",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Red",
-        "Black"
-      ],
-      "images": [
-        "images/products/_main/1023.jpg"
-      ]
-    },
-    {
-      "model": "DW-1212",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Red",
-        "Black",
-        "Red"
-      ],
-      "images": [
-        "images/products/_main/1212.jpg"
-      ]
-    },
-    {
-      "model": "DW-1025",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Red",
-        "Black"
-      ],
-      "images": [
-        "images/products/_main/1025.jpg"
-      ]
-    },
-    {
-      "model": "DW-1026",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Red",
-        "Black"
-      ],
-      "images": [
-        "images/products/_main/1026.jpg"
-      ]
-    },
-    {
-      "model": "DW-1027",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Red",
-        "Black"
-      ],
-      "images": [
-        "images/products/_main/1027.jpg"
-      ]
-    },
-    {
-      "model": "7811",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Red",
-        "Black",
-        "Royal Blue Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "2411",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Red",
-        "Royal Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/2411.jpg"
-      ]
-    },
-    {
-      "model": "2410",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Cream",
-        "Black",
-        "Royal Blue",
-        "Purple"
-      ],
-      "images": [
-        "images/products/_main/2410.jpg"
-      ]
-    },
-    {
-      "model": "DW-1213",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue",
-        "Black",
-        "Red"
-      ],
-      "images": [
-        "images/products/_main/1213.jpg"
-      ]
-    },
-    {
-      "model": "DW-1021",
-      "category": "primary",
-      "series": "School",
-      "size": "42×30×19",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue Green",
-        "Royal Blue",
-        "Black",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "DW-6915",
-      "category": "primary",
-      "series": "School",
-      "size": "39×29×19",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue Green",
-        "Royal Blue",
-        "Black",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "DW-6919",
-      "category": "primary",
-      "series": "School",
-      "size": "39×29×19",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue Green",
-        "Royal Blue",
-        "Black",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
     },
     {
       "model": "2011",
@@ -2529,383 +1369,63 @@
       ]
     },
     {
-      "model": "3339",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×19",
-      "priceCny": 44,
-      "priceUsd": 6.16,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Royal Blue Powder",
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Sky Blue"
-      ],
-      "images": []
-    },
-    {
-      "model": "Tutoring Bag",
-      "category": "primary",
-      "series": "School",
-      "note": "Tutoring bag",
-      "size": "—",
-      "priceCny": 18,
-      "priceUsd": 2.52,
-      "ctn": 140,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Powder",
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Sky Blue"
-      ],
-      "images": []
-    },
-    {
-      "model": "9921",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue Red",
-        "Black",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "9922",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue Purple",
-        "Royal Blue Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "9923",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue Green",
-        "Royal Blue Red",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "9925",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue Red",
-        "Black",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "9926",
-      "category": "primary",
-      "series": "School",
-      "size": "39×28×17",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Green",
-        "Royal Blue Red",
-        "Coffee",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "7812",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Red",
-        "Black",
-        "Royal Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": []
-    },
-    {
-      "model": "DW-1211",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue",
-        "Black",
-        "Green"
-      ],
-      "images": [
-        "images/products/_main/1211.jpg"
-      ]
-    },
-    {
-      "model": "DW-1218",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.42,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Red",
-        "Royal Blue Red"
-      ],
-      "images": [
-        "images/products/_main/1218.jpg"
-      ]
-    },
-    {
-      "model": "DW-1216",
-      "category": "primary",
-      "series": "School",
-      "size": "41×29×18",
-      "priceCny": 40,
-      "priceUsd": 5.6,
-      "ctn": 60,
-      "cbm": 0.45,
-      "stock": "In stock",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Royal Blue Red",
-        "Royal Blue Red"
-      ],
-      "images": [
-        "images/products/_main/1216.jpg"
-      ]
-    },
-    {
-      "model": "DW-238",
-      "category": "kids",
-      "series": "Kids Backpacks",
+      "model": "DW-2107",
+      "category": "kindergarten",
+      "series": "Kindergarten",
       "size": "30×25×12",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Blue"
-      ],
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
       "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-238.jpg"
-      ]
-    },
-    {
-      "model": "DW-239",
-      "category": "kids",
-      "series": "Kids Backpacks",
-      "size": "30×25×12",
       "colors": [
-        "Blue",
-        "Green",
-        "Light Blue",
-        "Pink",
-        "Rose"
-      ],
-      "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-239.jpg"
-      ]
-    },
-    {
-      "model": "DW-583",
-      "category": "primary",
-      "series": "Primary School Bags",
-      "size": "30×28×12",
-      "colors": [
+        "Blue Red",
+        "Royal Blue Red",
         "Purple",
-        "Pink",
-        "Blue",
-        "Green"
-      ],
-      "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-583.jpg"
-      ]
-    },
-    {
-      "model": "DW-585",
-      "category": "primary",
-      "series": "Primary School Bags",
-      "size": "30×28×12",
-      "colors": [
-        "Purple",
-        "Blue",
-        "Green",
         "Pink"
       ],
-      "stock": "In stock",
       "images": [
-        "images/products/_main/DW-585.jpg"
+        "images/products/_main/DW-2107.jpg"
       ]
     },
     {
-      "model": "DW-1611",
-      "category": "middle",
-      "series": "Middle Series",
-      "size": "49×31×18",
+      "model": "DW-2108",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
       "colors": [
+        "Pink",
         "Royal Blue",
         "Black",
-        "Gray",
-        "Blue"
+        "Purple"
       ],
-      "stock": "In stock",
       "images": [
-        "images/products/_main/DW-1611.jpg"
+        "images/products/_main/DW-2108.jpg"
       ]
     },
     {
-      "model": "DW-1809",
-      "category": "middle",
-      "series": "Middle Series",
-      "size": "46×31×18",
-      "colors": [
-        "Black",
-        "Blue",
-        "Purple",
-        "Green",
-        "Pink"
-      ],
+      "model": "DW-2109",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
       "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-1809.jpg"
-      ]
-    },
-    {
-      "model": "DW-1810",
-      "category": "middle",
-      "series": "Middle Series",
-      "size": "46.5×31×18",
       "colors": [
+        "Pink",
+        "Royal Blue",
         "Black",
-        "Blue",
-        "Purple",
-        "Green",
-        "Pink"
+        "Purple"
       ],
-      "stock": "In stock",
       "images": [
-        "images/products/_main/DW-1810.jpg"
-      ]
-    },
-    {
-      "model": "DW-1811",
-      "category": "middle",
-      "series": "Middle Series",
-      "size": "46×31×18",
-      "colors": [
-        "Black",
-        "Blue",
-        "Purple",
-        "Green",
-        "Pink"
-      ],
-      "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-1811.jpg"
-      ]
-    },
-    {
-      "model": "DW-1812",
-      "category": "middle",
-      "series": "Middle Series",
-      "size": "46×31×18",
-      "colors": [
-        "Black",
-        "Blue",
-        "Purple",
-        "Green",
-        "Pink"
-      ],
-      "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-1812.jpg"
-      ]
-    },
-    {
-      "model": "DW-1815",
-      "category": "middle",
-      "series": "Middle Series",
-      "size": "46×31×18",
-      "colors": [
-        "Black",
-        "Blue",
-        "Purple",
-        "Green",
-        "Pink"
-      ],
-      "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-1815.jpg"
+        "images/products/_main/DW-2109.jpg"
       ]
     },
     {
@@ -3115,6 +1635,1573 @@
       "images": [
         "images/products/_main/DW-2153.jpg"
       ]
+    },
+    {
+      "model": "DW-2404",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Purple",
+        "Pink",
+        "Red"
+      ],
+      "images": [
+        "images/products/_main/DW-2404.jpg"
+      ]
+    },
+    {
+      "model": "DW-2405",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Royal Blue Red",
+        "Pink",
+        "Purple",
+        "Beige Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-2405.jpg"
+      ]
+    },
+    {
+      "model": "DW-2406",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Blue Red",
+        "Green",
+        "Beige Pink",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-2406.jpg"
+      ]
+    },
+    {
+      "model": "DW-2407",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Orange",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-2407.jpg"
+      ]
+    },
+    {
+      "model": "DW-2408",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Pink",
+        "Royal Blue",
+        "Black",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/DW-2408.jpg"
+      ]
+    },
+    {
+      "model": "DW-2409",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "priceCny": 27,
+      "priceUsd": 3.78,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-2409.jpg"
+      ]
+    },
+    {
+      "model": "2410",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Cream",
+        "Black",
+        "Royal Blue",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/2410.jpg"
+      ]
+    },
+    {
+      "model": "2411",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Red",
+        "Royal Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/2411.jpg"
+      ]
+    },
+    {
+      "model": "3339",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×19",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Royal Blue Powder",
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Sky Blue"
+      ],
+      "images": []
+    },
+    {
+      "model": "3342",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×18",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue Green",
+        "Purple",
+        "Pink",
+        "Sky Blue"
+      ],
+      "images": [
+        "images/products/_main/3342.jpg"
+      ]
+    },
+    {
+      "model": "DW-3511",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Black-Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/3511.jpg"
+      ]
+    },
+    {
+      "model": "DW-3512",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Black-Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/3512.jpg"
+      ]
+    },
+    {
+      "model": "DW-3513",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Black",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/3513.jpg"
+      ]
+    },
+    {
+      "model": "DW-3611",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "26×20×10",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-3611.jpg",
+        "images/products/_main/DW-3611-royal-blue.jpg",
+        "images/products/_main/DW-3611-sky-blue.jpg",
+        "images/products/_main/DW-3611-purple.jpg",
+        "images/products/_main/DW-3611-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-3611-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3787,
+        6308,
+        10691,
+        14432,
+        18274,
+        20150,
+        23686,
+        24947,
+        28765,
+        30725,
+        34382,
+        37429,
+        39824,
+        41151,
+        44851,
+        48251
+      ]
+    },
+    {
+      "model": "DW-3612",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "26×20×10",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-3612.jpg",
+        "images/products/_main/DW-3612-royal-blue.jpg",
+        "images/products/_main/DW-3612-sky-blue.jpg",
+        "images/products/_main/DW-3612-purple.jpg",
+        "images/products/_main/DW-3612-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-3612-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3883,
+        6089,
+        9945,
+        13287,
+        16794,
+        18454,
+        21619,
+        22817,
+        26619,
+        28555,
+        32058,
+        35406,
+        38912,
+        41774
+      ],
+      "video": "videos/3612.mp4"
+    },
+    {
+      "model": "DW-3613",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "26×20×10",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-3613.jpg",
+        "images/products/_main/DW-3613-royal-blue.jpg",
+        "images/products/_main/DW-3613-sky-blue.jpg",
+        "images/products/_main/DW-3613-purple.jpg",
+        "images/products/_main/DW-3613-pink.jpg"
+      ],
+      "video": "videos/3613.mp4",
+      "detail": "images/products/_main/DW-3613-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3313,
+        5353,
+        8731,
+        12386,
+        15997,
+        17755,
+        20975,
+        22152,
+        25014,
+        27254,
+        30733,
+        33587,
+        37271,
+        40680,
+        43791
+      ]
+    },
+    {
+      "model": "5912",
+      "category": "kids",
+      "series": "New Series",
+      "size": "21×20×10",
+      "priceCny": 19,
+      "priceUsd": 2.7,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5916",
+      "category": "kids",
+      "series": "Custom",
+      "size": "21×20×10",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5916-b",
+      "category": "kids",
+      "series": "Custom",
+      "note": "variant",
+      "size": "21×20×10",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5926",
+      "category": "kids",
+      "series": "Custom",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5927",
+      "category": "kids",
+      "series": "Custom",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.5,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5928",
+      "category": "kids",
+      "series": "New Series",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/5928.jpg"
+      ]
+    },
+    {
+      "model": "5967",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/5967.jpg"
+      ]
+    },
+    {
+      "model": "5969",
+      "category": "kids",
+      "series": "Custom",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5970",
+      "category": "kids",
+      "series": "New Series",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5978",
+      "category": "kids",
+      "series": "New Series",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5980",
+      "category": "kids",
+      "series": "New Series",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "5983",
+      "category": "kids",
+      "series": "New Series",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/5983.jpg"
+      ]
+    },
+    {
+      "model": "5985",
+      "category": "kids",
+      "series": "New Series",
+      "size": "24×10×21",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/5985.jpg"
+      ]
+    },
+    {
+      "model": "DW-6719",
+      "category": "primary",
+      "series": "School",
+      "size": "39×29×17",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Black",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/6719.jpg"
+      ]
+    },
+    {
+      "model": "DW-6818",
+      "category": "primary",
+      "series": "School",
+      "size": "42×30×18",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 45,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Black-Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "DW-6915",
+      "category": "primary",
+      "series": "School",
+      "size": "39×29×19",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue Green",
+        "Royal Blue",
+        "Black",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "DW-6917",
+      "category": "primary",
+      "series": "School",
+      "size": "39×29×19",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue Green",
+        "Royal Blue",
+        "Black",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "DW-6919",
+      "category": "primary",
+      "series": "School",
+      "size": "39×29×19",
+      "priceCny": 44,
+      "priceUsd": 6.16,
+      "ctn": 60,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue Green",
+        "Royal Blue",
+        "Black",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "7811",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Red",
+        "Black",
+        "Royal Blue Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "7812",
+      "category": "primary",
+      "series": "School",
+      "size": "41×29×18",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Red",
+        "Black",
+        "Royal Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "9921",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue Red",
+        "Black",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "9922",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue Purple",
+        "Royal Blue Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "9923",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "9925",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue Red",
+        "Black",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "9926",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue Red",
+        "Coffee",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "9927",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Royal Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "9928",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Black",
+        "Royal Blue Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "9929",
+      "category": "primary",
+      "series": "School",
+      "size": "39×28×17",
+      "priceCny": 40,
+      "priceUsd": 5.6,
+      "ctn": 60,
+      "cbm": 0.42,
+      "stock": "In stock",
+      "colors": [
+        "Green",
+        "Black",
+        "Royal Blue Red",
+        "Purple",
+        "Pink"
+      ],
+      "images": []
+    },
+    {
+      "model": "98011",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×20×10",
+      "priceCny": 19,
+      "priceUsd": 2.7,
+      "ctn": 120,
+      "cbm": 0.2,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98011.jpg"
+      ]
+    },
+    {
+      "model": "98012",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×20×10",
+      "priceCny": 19,
+      "priceUsd": 2.7,
+      "ctn": 120,
+      "cbm": 0.2,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98012.jpg"
+      ]
+    },
+    {
+      "model": "98013",
+      "category": "kids",
+      "series": "Custom",
+      "size": "21×20×10",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98022",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "24×10×21",
+      "priceCny": 18,
+      "priceUsd": 2.5,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98023",
+      "category": "kids",
+      "series": "New Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98023.jpg"
+      ]
+    },
+    {
+      "model": "98025",
+      "category": "kids",
+      "series": "Custom",
+      "size": "21×10×20",
+      "priceCny": 18,
+      "priceUsd": 2.5,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98026",
+      "category": "kids",
+      "series": "New Series",
+      "size": "21×10×20",
+      "priceCny": 18,
+      "priceUsd": 2.5,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98026.jpg"
+      ]
+    },
+    {
+      "model": "98029",
+      "category": "kids",
+      "series": "New Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98029.jpg"
+      ]
+    },
+    {
+      "model": "98030",
+      "category": "kids",
+      "series": "New Series",
+      "size": "21×10×20",
+      "priceCny": 18,
+      "priceUsd": 2.5,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98030.jpg"
+      ]
+    },
+    {
+      "model": "98068",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98068.jpg"
+      ]
+    },
+    {
+      "model": "98069",
+      "category": "kids",
+      "series": "New Series",
+      "size": "21×10×20",
+      "priceCny": 17.5,
+      "priceUsd": 2.45,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98070",
+      "category": "kids",
+      "series": "New Series",
+      "size": "21×10×20",
+      "priceCny": 18,
+      "priceUsd": 2.5,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98070.jpg"
+      ]
+    },
+    {
+      "model": "98071",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98071.jpg"
+      ]
+    },
+    {
+      "model": "98072",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98072.jpg",
+        "images/products/_main/98072-rose-red.jpg",
+        "images/products/_main/98072-pink.jpg",
+        "images/products/_main/98072-white.jpg",
+        "images/products/_main/98072-blue.jpg",
+        "images/products/_main/98072-rainbow.jpg",
+        "images/products/_main/98072-purple.jpg"
+      ],
+      "detail": "images/products/_main/98072-detail-long.jpg",
+      "detailAnchors": [
+        220,
+        2268,
+        4316,
+        6364,
+        8412,
+        10460,
+        12508,
+        14556,
+        16604,
+        18652,
+        20700,
+        22748,
+        24796,
+        26844,
+        28892,
+        30940,
+        32988,
+        35036,
+        37084,
+        39132,
+        41180
+      ]
+    },
+    {
+      "model": "98073",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98073.jpg"
+      ]
+    },
+    {
+      "model": "98080",
+      "category": "kids",
+      "series": "Custom",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98083",
+      "category": "kids",
+      "series": "98 Series",
+      "note": "Shell",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98085",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Pink",
+        "White",
+        "Purple",
+        "Rainbow"
+      ],
+      "images": [
+        "images/products/_main/98085.jpg",
+        "images/products/_main/98085-pink.jpg",
+        "images/products/_main/98085-white.jpg",
+        "images/products/_main/98085-white-2.jpg",
+        "images/products/_main/98085-purple.jpg",
+        "images/products/_main/98085-rainbow.jpg",
+        "images/products/_main/98085-white-3.jpg",
+        "images/products/_main/98085-pink-2.jpg"
+      ],
+      "detail": "images/products/_main/98085-detail-long.jpg",
+      "detailAnchors": [
+        220,
+        2268,
+        4316,
+        6364,
+        8412,
+        10460,
+        12508,
+        14556,
+        16604,
+        18652,
+        20700,
+        22748,
+        24796,
+        26844,
+        28892,
+        30940,
+        32988,
+        35036,
+        37084,
+        39132,
+        41180
+      ]
+    },
+    {
+      "model": "98086",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98087",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98087.jpg"
+      ]
+    },
+    {
+      "model": "98090",
+      "category": "kids",
+      "series": "Custom",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98092",
+      "category": "kids",
+      "series": "98 Series",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98092.jpg"
+      ]
+    },
+    {
+      "model": "98093",
+      "category": "kids",
+      "series": "Custom",
+      "size": "21×10×20",
+      "priceCny": 17,
+      "priceUsd": 2.4,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "Custom",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": []
+    },
+    {
+      "model": "98097",
+      "category": "kids",
+      "series": "New Series",
+      "note": "PET sequin",
+      "size": "21×10×20",
+      "priceCny": 18,
+      "priceUsd": 2.5,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98097.jpg"
+      ]
+    },
+    {
+      "model": "98099",
+      "category": "kids",
+      "series": "New Series",
+      "size": "21×10×20",
+      "priceCny": 18,
+      "priceUsd": 2.5,
+      "ctn": 120,
+      "cbm": 0.16,
+      "stock": "In stock",
+      "colors": [
+        "Rose Red",
+        "Pink",
+        "White",
+        "Blue",
+        "Rainbow",
+        "Purple"
+      ],
+      "images": [
+        "images/products/_main/98099.jpg"
+      ]
+    },
+    {
+      "model": "Tutoring Bag",
+      "category": "primary",
+      "series": "School",
+      "note": "Tutoring bag",
+      "size": "—",
+      "priceCny": 18,
+      "priceUsd": 2.52,
+      "ctn": 140,
+      "cbm": 0.45,
+      "stock": "In stock",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Royal Blue Powder",
+        "Royal Blue Green",
+        "Royal Blue Red",
+        "Sky Blue"
+      ],
+      "images": []
     }
   ]
 }
