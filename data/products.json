@@ -1419,8 +1419,14 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-589.jpg"
-      ]
+        "images/products/_main/DW-589.jpg",
+        "images/products/_main/DW-589-green.jpg",
+        "images/products/_main/DW-589-royal-blue.jpg",
+        "images/products/_main/DW-589-sky-blue.jpg",
+        "images/products/_main/DW-589-purple.jpg",
+        "images/products/_main/DW-589-pink.jpg"
+      ],
+      "video": "videos/589.mp4"
     },
     {
       "model": "DW-591",
