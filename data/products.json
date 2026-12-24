@@ -1342,7 +1342,9 @@
         "images/products/_main/DW-3612-sky-blue.jpg",
         "images/products/_main/DW-3612-purple.jpg",
         "images/products/_main/DW-3612-pink.jpg"
-      ]
+      ],
+      "detail": "images/products/_main/DW-3612-detail-long.jpg",
+      "detailAnchors": [0, 3883, 6089, 9945, 13287, 16794, 18454, 21619, 22817, 26619, 28555, 32058, 35406, 38912, 41774]
     },
     {
       "model": "DW-3613",
