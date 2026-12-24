@@ -429,12 +429,19 @@
       "size": "30×25×12",
       "colors": [
         "Purple",
-        "Pink",
-        "Blue"
+        "Royal Blue",
+        "Royal Blue Red",
+        "Sky Blue",
+        "Pink"
       ],
       "stock": "In stock",
       "images": [
-        "images/products/_main/DW-238.jpg"
+        "images/products/_main/DW-238.jpg",
+        "images/products/_main/DW-238-purple.jpg",
+        "images/products/_main/DW-238-royal-blue.jpg",
+        "images/products/_main/DW-238-royal-blue-red.jpg",
+        "images/products/_main/DW-238-sky-blue.jpg",
+        "images/products/_main/DW-238-pink.jpg"
       ]
     },
     {
