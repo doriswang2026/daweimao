@@ -1399,7 +1399,9 @@
         "images/products/_main/DW-587-purple.jpg",
         "images/products/_main/DW-587-pink.jpg"
       ],
-      "video": "videos/587.mp4"
+      "video": "videos/587.mp4",
+      "detail": "images/products/_main/DW-587-detail-long.jpg",
+      "detailAnchors": [0, 3000, 6400, 9400, 12000]
     },
     {
       "model": "DW-589",
