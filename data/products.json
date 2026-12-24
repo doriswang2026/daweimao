@@ -1392,7 +1392,12 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-587.jpg"
+        "images/products/_main/DW-587.jpg",
+        "images/products/_main/DW-587-green.jpg",
+        "images/products/_main/DW-587-royal-blue.jpg",
+        "images/products/_main/DW-587-sky-blue.jpg",
+        "images/products/_main/DW-587-purple.jpg",
+        "images/products/_main/DW-587-pink.jpg"
       ]
     },
     {
