@@ -442,6 +442,16 @@
         "images/products/_main/DW-238-royal-blue-red.jpg",
         "images/products/_main/DW-238-sky-blue.jpg",
         "images/products/_main/DW-238-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-238-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        2180,
+        3960,
+        6040,
+        8040,
+        9690,
+        12060
       ]
     },
     {
