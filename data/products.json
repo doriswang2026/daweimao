@@ -282,7 +282,9 @@
         "images/products/_main/1827-1-03.jpg",
         "images/products/_main/1827-1-04.jpg"
       ],
-      "video": "videos/1827-1.mp4"
+      "video": "videos/1827-1.mp4",
+      "detail": "images/products/_main/1827-1-detail-long.jpg",
+      "detailAnchors": [220, 2268, 4316, 6364, 8412, 10460, 12508]
     },
     {
       "model": "1828-1",
@@ -311,7 +313,9 @@
         "images/products/_main/1828-1-03.jpg",
         "images/products/_main/1828-1-04.jpg"
       ],
-      "video": "videos/1828-1.mp4"
+      "video": "videos/1828-1.mp4",
+      "detail": "images/products/_main/1828-1-detail-long.jpg",
+      "detailAnchors": [220, 2268, 4316, 6364, 8412, 10460, 12508]
     },
     {
       "model": "1805-1",
