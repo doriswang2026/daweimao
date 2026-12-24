@@ -1370,7 +1370,9 @@
         "images/products/_main/DW-3613-purple.jpg",
         "images/products/_main/DW-3613-pink.jpg"
       ],
-      "video": "videos/3613.mp4"
+      "video": "videos/3613.mp4",
+      "detail": "images/products/_main/DW-3613-detail-long.jpg",
+      "detailAnchors": [0, 3313, 5353, 8731, 12386, 15997, 17755, 20975, 22152, 25014, 27254, 30733, 33587, 37271, 40680, 43791]
     },
     {
       "model": "DW-587",
