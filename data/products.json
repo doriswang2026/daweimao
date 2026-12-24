@@ -488,7 +488,7 @@
       "model": "DW-572",
       "category": "kindergarten",
       "series": "Kindergarten",
-      "size": "30×25×12",
+      "size": "30×28×12",
       "priceCny": 27,
       "priceUsd": 3.78,
       "ctn": 100,
@@ -502,7 +502,21 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-572.jpg"
+        "images/products/_main/DW-572.jpg",
+        "images/products/_main/DW-572-green.jpg",
+        "images/products/_main/DW-572-royal-blue.jpg",
+        "images/products/_main/DW-572-sky-blue.jpg",
+        "images/products/_main/DW-572-purple.jpg",
+        "images/products/_main/DW-572-pink.jpg"
+      ],
+      "video": "videos/572.mp4",
+      "detail": "images/products/_main/DW-572-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
       ]
     },
     {
