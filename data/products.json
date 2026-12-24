@@ -423,6 +423,38 @@
       ]
     },
     {
+      "model": "DW-238",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "colors": [
+        "Purple",
+        "Pink",
+        "Blue"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-238.jpg"
+      ]
+    },
+    {
+      "model": "DW-239",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "30×25×12",
+      "colors": [
+        "Blue",
+        "Green",
+        "Light Blue",
+        "Pink",
+        "Rose"
+      ],
+      "stock": "In stock",
+      "images": [
+        "images/products/_main/DW-239.jpg"
+      ]
+    },
+    {
       "model": "DW-572",
       "category": "kindergarten",
       "series": "Kindergarten",
@@ -1058,38 +1090,6 @@
         37271,
         40680,
         43791
-      ]
-    },
-    {
-      "model": "DW-238",
-      "category": "kids",
-      "series": "Kids Backpacks",
-      "size": "30×25×12",
-      "colors": [
-        "Purple",
-        "Pink",
-        "Blue"
-      ],
-      "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-238.jpg"
-      ]
-    },
-    {
-      "model": "DW-239",
-      "category": "kids",
-      "series": "Kids Backpacks",
-      "size": "30×25×12",
-      "colors": [
-        "Blue",
-        "Green",
-        "Light Blue",
-        "Pink",
-        "Rose"
-      ],
-      "stock": "In stock",
-      "images": [
-        "images/products/_main/DW-239.jpg"
       ]
     },
     {
