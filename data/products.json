@@ -971,7 +971,20 @@
         "Purple"
       ],
       "images": [
-        "images/products/_main/DW-2108.jpg"
+        "images/products/_main/DW-2108.jpg",
+        "images/products/_main/DW-2108-pink.jpg",
+        "images/products/_main/DW-2108-royal-blue.jpg",
+        "images/products/_main/DW-2108-black.jpg",
+        "images/products/_main/DW-2108-purple.jpg"
+      ],
+      "detail": "images/products/_main/DW-2108-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        13000,
+        16200
       ]
     },
     {
