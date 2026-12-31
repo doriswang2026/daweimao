@@ -916,7 +916,21 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-597.jpg"
+        "images/products/_main/DW-597.jpg",
+        "images/products/_main/DW-597-green.jpg",
+        "images/products/_main/DW-597-royal-blue.jpg",
+        "images/products/_main/DW-597-sky-blue.jpg",
+        "images/products/_main/DW-597-purple.jpg",
+        "images/products/_main/DW-597-pink.jpg"
+      ],
+      "video": "videos/597.mp4",
+      "detail": "images/products/_main/DW-597-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
       ]
     },
     {
