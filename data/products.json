@@ -710,7 +710,20 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-591.jpg"
+        "images/products/_main/DW-591.jpg",
+        "images/products/_main/DW-591-green.jpg",
+        "images/products/_main/DW-591-royal-blue.jpg",
+        "images/products/_main/DW-591-sky-blue.jpg",
+        "images/products/_main/DW-591-purple.jpg",
+        "images/products/_main/DW-591-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-591-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
       ]
     },
     {
