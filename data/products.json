@@ -608,7 +608,20 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-588.jpg"
+        "images/products/_main/DW-588.jpg",
+        "images/products/_main/DW-588-green.jpg",
+        "images/products/_main/DW-588-royal-blue.jpg",
+        "images/products/_main/DW-588-sky-blue.jpg",
+        "images/products/_main/DW-588-purple.jpg",
+        "images/products/_main/DW-588-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-588-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
       ]
     },
     {
