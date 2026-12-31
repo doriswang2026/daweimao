@@ -938,7 +938,18 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-2107.jpg"
+        "images/products/_main/DW-2107.jpg",
+        "images/products/_main/DW-2107-blue-red.jpg",
+        "images/products/_main/DW-2107-royal-blue-red.jpg",
+        "images/products/_main/DW-2107-purple.jpg",
+        "images/products/_main/DW-2107-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-2107-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400
       ]
     },
     {
