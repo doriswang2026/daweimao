@@ -934,27 +934,6 @@
       ]
     },
     {
-      "model": "DW-678",
-      "category": "kindergarten",
-      "series": "Kindergarten",
-      "size": "31×25×12",
-      "priceCny": 27,
-      "priceUsd": 3.78,
-      "ctn": 100,
-      "cbm": 0.3,
-      "stock": "In stock",
-      "colors": [
-        "Royal Blue",
-        "Royal Blue Red",
-        "Sky Blue",
-        "Purple",
-        "Pink"
-      ],
-      "images": [
-        "images/products/_main/DW-678.jpg"
-      ]
-    },
-    {
       "model": "DW-2107",
       "category": "kindergarten",
       "series": "Kindergarten",
@@ -2634,6 +2613,40 @@
       "stock": "In stock",
       "images": [
         "images/products/_main/DW-2153.jpg"
+      ]
+    },
+    {
+      "model": "DW-678",
+      "category": "kindergarten",
+      "series": "Kindergarten",
+      "size": "33×24×14",
+      "priceCny": 25,
+      "priceUsd": 3.5,
+      "ctn": 100,
+      "cbm": 0.3,
+      "stock": "In stock",
+      "colors": [
+        "Royal Blue",
+        "Royal Blue Red",
+        "Sky Blue",
+        "Purple",
+        "Pink"
+      ],
+      "images": [
+        "images/products/_main/DW-678.jpg",
+        "images/products/_main/DW-678-royal-blue.jpg",
+        "images/products/_main/DW-678-royal-blue-red.jpg",
+        "images/products/_main/DW-678-sky-blue.jpg",
+        "images/products/_main/DW-678-purple.jpg",
+        "images/products/_main/DW-678-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-678-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
       ]
     }
   ]
