@@ -676,7 +676,20 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-590.jpg"
+        "images/products/_main/DW-590.jpg",
+        "images/products/_main/DW-590-green.jpg",
+        "images/products/_main/DW-590-royal-blue.jpg",
+        "images/products/_main/DW-590-sky-blue.jpg",
+        "images/products/_main/DW-590-purple.jpg",
+        "images/products/_main/DW-590-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-590-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
       ]
     },
     {
