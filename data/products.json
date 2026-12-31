@@ -1038,7 +1038,20 @@
         "Red"
       ],
       "images": [
-        "images/products/_main/DW-2404.jpg"
+        "images/products/_main/DW-2404.jpg",
+        "images/products/_main/DW-2404-green.jpg",
+        "images/products/_main/DW-2404-royal-blue.jpg",
+        "images/products/_main/DW-2404-purple.jpg",
+        "images/products/_main/DW-2404-pink.jpg",
+        "images/products/_main/DW-2404-red.jpg"
+      ],
+      "detail": "images/products/_main/DW-2404-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        13000
       ]
     },
     {
