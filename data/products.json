@@ -881,7 +881,20 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-596.jpg"
+        "images/products/_main/DW-596.jpg",
+        "images/products/_main/DW-596-green.jpg",
+        "images/products/_main/DW-596-royal-blue.jpg",
+        "images/products/_main/DW-596-sky-blue.jpg",
+        "images/products/_main/DW-596-purple.jpg",
+        "images/products/_main/DW-596-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-596-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        12000
       ]
     },
     {
