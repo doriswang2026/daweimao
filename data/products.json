@@ -1072,7 +1072,21 @@
         "Beige Pink"
       ],
       "images": [
-        "images/products/_main/DW-2405.jpg"
+        "images/products/_main/DW-2405.jpg",
+        "images/products/_main/DW-2405-royal-blue.jpg",
+        "images/products/_main/DW-2405-royal-blue-red.jpg",
+        "images/products/_main/DW-2405-pink.jpg",
+        "images/products/_main/DW-2405-purple.jpg",
+        "images/products/_main/DW-2405-beige-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-2405-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        13000,
+        16200
       ]
     },
     {
