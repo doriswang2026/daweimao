@@ -1703,7 +1703,7 @@
       "model": "98073",
       "category": "kids",
       "series": "98 Series",
-      "size": "21×10×20",
+      "size": "22×11×23",
       "priceCny": 17,
       "priceUsd": 2.4,
       "ctn": 120,
@@ -1718,8 +1718,24 @@
         "Purple"
       ],
       "images": [
-        "images/products/_main/98073.jpg"
-      ]
+        "images/products/_main/98073.jpg",
+        "images/products/_main/98073-rose-red.jpg",
+        "images/products/_main/98073-pink.jpg",
+        "images/products/_main/98073-white.jpg",
+        "images/products/_main/98073-blue.jpg",
+        "images/products/_main/98073-rainbow.jpg",
+        "images/products/_main/98073-purple.jpg"
+      ],
+      "detail": "images/products/_main/98073-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        13000,
+        16200
+      ],
+      "video": "videos/98073.mp4"
     },
     {
       "model": "98085",
