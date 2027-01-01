@@ -1142,7 +1142,22 @@
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-2407.jpg"
+        "images/products/_main/DW-2407.jpg",
+        "images/products/_main/DW-2407-orange.jpg",
+        "images/products/_main/DW-2407-royal-blue.jpg",
+        "images/products/_main/DW-2407-sky-blue.jpg",
+        "images/products/_main/DW-2407-purple.jpg",
+        "images/products/_main/DW-2407-pink.jpg"
+      ],
+      "video": "videos/2407.mp4",
+      "detail": "images/products/_main/DW-2407-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        13000,
+        16200
       ]
     },
     {
