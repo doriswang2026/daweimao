@@ -1171,13 +1171,28 @@
       "cbm": 0.3,
       "stock": "In stock",
       "colors": [
+        "Purple",
         "Pink",
         "Royal Blue",
-        "Black",
-        "Purple"
+        "Baby Blue Red",
+        "Off-white"
       ],
       "images": [
-        "images/products/_main/DW-2408.jpg"
+        "images/products/_main/DW-2408.jpg",
+        "images/products/_main/DW-2408-purple.jpg",
+        "images/products/_main/DW-2408-pink.jpg",
+        "images/products/_main/DW-2408-royal-blue.jpg",
+        "images/products/_main/DW-2408-baby-blue-red.jpg",
+        "images/products/_main/DW-2408-off-white.jpg"
+      ],
+      "detail": "images/products/_main/DW-2408-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        13000,
+        16200
       ]
     },
     {
