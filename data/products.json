@@ -1748,20 +1748,23 @@
       "cbm": 0.16,
       "stock": "In stock",
       "colors": [
-        "Pink",
-        "White",
-        "Purple",
-        "Rainbow"
+        "Champagne",
+        "Rose Pink",
+        "Peach Gold",
+        "Silver",
+        "Silver Blue",
+        "Rainbow",
+        "Lilac"
       ],
       "images": [
         "images/products/_main/98085.jpg",
-        "images/products/_main/98085-pink.jpg",
-        "images/products/_main/98085-white.jpg",
-        "images/products/_main/98085-white-2.jpg",
-        "images/products/_main/98085-purple.jpg",
+        "images/products/_main/98085-champagne.jpg",
+        "images/products/_main/98085-rose-pink.jpg",
+        "images/products/_main/98085-peach-gold.jpg",
+        "images/products/_main/98085-silver.jpg",
+        "images/products/_main/98085-silver-blue.jpg",
         "images/products/_main/98085-rainbow.jpg",
-        "images/products/_main/98085-white-3.jpg",
-        "images/products/_main/98085-pink-2.jpg"
+        "images/products/_main/98085-lilac.jpg"
       ],
       "detail": "images/products/_main/98085-detail-long.jpg",
       "detailAnchors": [
