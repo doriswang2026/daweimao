@@ -1208,12 +1208,26 @@
       "colors": [
         "Green",
         "Royal Blue",
-        "Sky Blue",
+        "Off-white",
         "Purple",
         "Pink"
       ],
       "images": [
-        "images/products/_main/DW-2409.jpg"
+        "images/products/_main/DW-2409.jpg",
+        "images/products/_main/DW-2409-green.jpg",
+        "images/products/_main/DW-2409-royal-blue.jpg",
+        "images/products/_main/DW-2409-off-white.jpg",
+        "images/products/_main/DW-2409-purple.jpg",
+        "images/products/_main/DW-2409-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-2409-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        13000,
+        16200
       ]
     },
     {
