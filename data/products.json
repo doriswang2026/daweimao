@@ -1100,14 +1100,28 @@
       "cbm": 0.3,
       "stock": "In stock",
       "colors": [
-        "Blue Red",
-        "Green",
-        "Beige Pink",
         "Purple",
-        "Pink"
+        "Pink",
+        "Blue",
+        "Green",
+        "Lavender Pink"
       ],
       "images": [
-        "images/products/_main/DW-2406.jpg"
+        "images/products/_main/DW-2406.jpg",
+        "images/products/_main/DW-2406-purple.jpg",
+        "images/products/_main/DW-2406-pink.jpg",
+        "images/products/_main/DW-2406-blue.jpg",
+        "images/products/_main/DW-2406-green.jpg",
+        "images/products/_main/DW-2406-lavender-pink.jpg"
+      ],
+      "detail": "images/products/_main/DW-2406-detail-long.jpg",
+      "detailAnchors": [
+        0,
+        3000,
+        6400,
+        9400,
+        13000,
+        16200
       ]
     },
     {
